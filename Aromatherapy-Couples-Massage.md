@@ -1,0 +1,1 @@
+LaVida Massage offers [**aromatherapy and couples massage**](https://lavidamassagetroymi.com/massage-services/aromatherapy/) therapy. We provide a soothing experience by combining the magic of smell with the touch. We use only top-quality plant-based oil and flowers to make the session cozy and safe for you and your partner.
